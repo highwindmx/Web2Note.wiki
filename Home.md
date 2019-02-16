@@ -13,9 +13,17 @@
 
 ### 随便说说
 自从Wiznote的Firefox插件凉凉以后就一直很难受，不过自从有大大介绍了[SingleFile](https://meta.appinn.com/t/topic/6494/38)以后，世界仿佛又友好了一些。
+
 不过摘录是可以了，怎么接下来收集管理就要靠自己了。
-还好PyQt（本来是想用Flask或者Dash做的，不过还是偷懒了）是个很好的工具，就拿来练练手。
+
+还好PyQt（本来是想用Flask或者Dash+summernote做的，不过还是偷懒了）是个很好的工具，过年闲下来就拿来练练手。
+
 里面涉及了不少的PyQt各种模块Widget的使用方式，尤其是WebEngine这个香饽饽。
+
 另外对于数据库没有用Sql，而是讨了个巧用Pandas加Json的方式，也算是土法上阵，用着感觉还不错。
+
 每个笔记没有打包zip，原因是。。。python的zip没有一个好的remove的方法╮(╯▽╰)╭。
+
 对于解析网页那块，主要网摘的是微信倒过来文章，各位如果有想魔改的随便整module/db.py下的parse函数就行。
+
+

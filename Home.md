@@ -15,7 +15,9 @@
 
 刚开始选择进入界面选择好路径，然后点击左上角“重载”-》“重载所有的笔记” 然后就可以了。
 
-![Main](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-02-16_21-46-13.png?raw=true)
+![MainWin1](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-02-16_21-46-13.png)
+
+![MainWin2](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-02-20_20-11-05.png)
 
 ### 随便说说
 自从Wiznote的Firefox插件凉凉以后就一直很难受，不过自从有大大介绍了[SingleFile](https://meta.appinn.com/t/topic/6494/38)以后，世界仿佛又友好了一些。所以这个项目也可以认为是一个Wiznote Alternative

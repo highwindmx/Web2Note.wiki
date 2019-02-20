@@ -4,10 +4,14 @@
 * python>=3.5
 * 然后下列包都可以pip安装：
 * lxml==4.3.1
+* jieba==0.39
+* wordcloud==1.5.0
 * pandas==0.24.1
 * Send2Trash==1.5.0
 * PyQt5==5.12 (注意PyQtWebEngine可能需要单独安装，`pip install PyQtWebEngine`)
 * beautifulsoup4==4.7.1
+[以上内容通过`pipreqs ./ --encoding='utf8'`得到]
+
 
 ![Main](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-02-16_21-46-13.png?raw=true)
 

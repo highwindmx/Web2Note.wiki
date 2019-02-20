@@ -10,6 +10,7 @@
 * Send2Trash==1.5.0
 * PyQt5==5.12 (注意PyQtWebEngine可能需要单独安装，`pip install PyQtWebEngine`)
 * beautifulsoup4==4.7.1
+
 [以上内容通过`pipreqs ./ --encoding='utf8'`得到]
 
 

@@ -13,11 +13,12 @@
 
 [以上内容通过`pipreqs ./ --encoding='utf8'`得到]
 
+刚开始选择进入界面选择好路径，然后点击左上角“重载”-》“重载所有的笔记” 然后就可以了。
 
 ![Main](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-02-16_21-46-13.png?raw=true)
 
 ### 随便说说
-自从Wiznote的Firefox插件凉凉以后就一直很难受，不过自从有大大介绍了[SingleFile](https://meta.appinn.com/t/topic/6494/38)以后，世界仿佛又友好了一些。
+自从Wiznote的Firefox插件凉凉以后就一直很难受，不过自从有大大介绍了[SingleFile](https://meta.appinn.com/t/topic/6494/38)以后，世界仿佛又友好了一些。所以这个项目也可以认为是一个Wiznote Alternative
 
 不过摘录是可以了，怎么接下来收集管理就要靠自己了。
 

@@ -6,13 +6,14 @@
 * PyQt5==5.12 (注意PyQtWebEngine可能需要单独安装，`pip install PyQtWebEngine`)
 * pyqtgraph==0.10.0
 * lxml==4.3.1
+* beautifulsoup4==4.7.1
 * jieba==0.39
 * wordcloud==1.5.0
-* pandas==0.24.1
 * Send2Trash==1.5.0
+* pandas==0.24.1
 * numpy==1.16.2
+* scipy==1.2.1
 * matplotlib==3.0.3
-* beautifulsoup4==4.7.1
 * python_speech_features==0.6
 * librosa==0.6.3
 * dtw==1.3.3

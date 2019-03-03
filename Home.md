@@ -3,13 +3,19 @@
 ### 快速使用指南
 * python>=3.5
 * 然后下列包都可以pip安装：
+* PyQt5==5.12 (注意PyQtWebEngine可能需要单独安装，`pip install PyQtWebEngine`)
+* pyqtgraph==0.10.0
 * lxml==4.3.1
 * jieba==0.39
 * wordcloud==1.5.0
 * pandas==0.24.1
 * Send2Trash==1.5.0
-* PyQt5==5.12 (注意PyQtWebEngine可能需要单独安装，`pip install PyQtWebEngine`)
+* numpy==1.16.2
+* matplotlib==3.0.3
 * beautifulsoup4==4.7.1
+* python_speech_features==0.6
+* librosa==0.6.3
+* dtw==1.3.3
 
 [以上内容通过`pipreqs ./ --encoding='utf8'`得到]
 
@@ -18,6 +24,9 @@
 ![MainWin1](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-02-16_21-46-13.png)
 
 ![MainWin2](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-02-20_20-11-05.png)
+
+![AudioINOUT](https://github.com/highwindmx/Web2Note/blob/master/wiki/Snipaste_2019-03-03_22-59-57.png)
+
 
 ### 随便说说
 自从Wiznote的Firefox插件凉凉以后就一直很难受，不过自从有大大介绍了[SingleFile](https://meta.appinn.com/t/topic/6494/38)以后，世界仿佛又友好了一些。所以这个项目也可以认为是一个Wiznote Alternative
